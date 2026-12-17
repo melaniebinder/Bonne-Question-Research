@@ -2,7 +2,7 @@
 
 **Evidence brief: "Is fertility really impacted by my work stress?"**
 
-*Notes, not prose. Restructured Dec 16, 2026 into 3 sections. Gut take: small impact, but overstated. Earlier version (pushback, age deep dive, context notes) archived at briefs/archive/fertility-work-stress-evidence-brief-v1.md.*
+*Notes, not prose. Restructured Dec 16, 2026 into 3 sections. Gut take: small impact, but overstated.*
 
 *Dates = publication year (month where known). Where the exact paper title wasn't confirmed, the header is a description in [brackets].*
 
