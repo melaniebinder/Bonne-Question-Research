@@ -5,3 +5,4 @@ Research notes behind my Substack articles. Each Markdown file is an evidence br
 ## Briefs
 
 - [Is stress impacting my fertility? - Research](is-stress-impacting-my-fertility-research.md)
+- [Do New Year's resolutions actually work? - Research](do-new-years-resolutions-actually-work-research.md)
